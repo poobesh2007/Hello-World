@@ -1,13 +1,15 @@
 public class HelloName {
+
     public static void main(String[] args) {
 
+        String name;
+
         if (args.length > 0) {
-            String name = args[0];
-            System.out.println("Hello " + name);
-        } 
-        else {
-            System.out.println("Please provide your name as a command line argument.");
+            name = args[0];
+        } else {
+            name = "World";
         }
 
+        System.out.println("Hello " + name);
     }
 }
